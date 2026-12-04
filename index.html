@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wanderlust - Discover curated travel experiences, seamless itineraries, and breathtaking destinations worldwide.">
+  <title>Wanderlust | Explore the World Beyond Boundaries</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Wander<span>lust</span></a>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Primary Navigation -->
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#destinations" class="nav-link">Destinations</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <p class="hero-tagline">Your Next Great Adventure Awaits</p>
+          <h1 class="hero-title">Discover the World Beyond Boundaries</h1>
+          <p class="hero-description">
+            Plan effortless journeys, uncover hidden gems, and book curated local experiences all in one intelligent travel companion.
+          </p>
+          <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Features Section -->
+    <section id="features" class="features-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">About Wanderlust</span>
+          <h2 class="section-title">Travel Smarter, Deeper, and Stress-Free</h2>
+          <p class="mission-statement">
+            <strong>Our Mission:</strong> To empower curious travelers to connect authentically with global cultures by removing the friction from trip planning.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🌎</div>
+            <h3>Curated Itineraries</h3>
+            <p>Tailored day-by-day travel plans crafted by local experts to match your pace, budget, and interests.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">📱</div>
+            <h3>Offline Access</h3>
+            <p>Access maps, boarding passes, and saved guides anywhere in the world—even without an internet connection.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">💰</div>
+            <h3>Smart Budget Tracker</h3>
+            <p>Track expenses in real time with automatic currency conversion and transparent local pricing insights.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section id="destinations" class="destinations-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Top Picks</span>
+          <h2 class="section-title">Popular Destinations</h2>
+          <p class="section-intro">Handpicked escapes offering unforgettable scenery, rich heritage, and vibrant local culture.</p>
+        </div>
+
+        <div class="destinations-grid">
+          <!-- Destination 1 -->
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <img src="images/Santorini Caldera.jpg" alt="Scenic view of Santorini whitewashed buildings overlooking the blue sea">
+            </div>
+            <div class="card-content">
+              <span class="destination-tag">Greece</span>
+              <h3>Santorini Caldera</h3>
+              <p>Experience iconic whitewashed cliffside villages, volcanic beaches, and world-famous Aegean sunsets.</p>
+              <a href="#contact" class="card-link">Plan This Trip →</a>
+            </div>
+          </article>
+
+          <!-- Destination 2 -->
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <img src="images/Kyoto Heritage Trails.jpg" alt="Traditional wooden pagoda surrounded by autumn trees in Kyoto">
+            </div>
+            <div class="card-content">
+              <span class="destination-tag">Japan</span>
+              <h3>Kyoto Heritage Trails</h3>
+              <p>Walk through tranquil bamboo groves, centuries-old Zen temples, and historic lantern-lit tea districts.</p>
+              <a href="#contact" class="card-link">Plan This Trip →</a>
+            </div>
+          </article>
+
+          <!-- Destination 3 -->
+          <article class="destination-card">
+            <div class="card-image-wrapper">
+              <img src="images/Banff Alpine Escape.jpg" alt="Snow-capped peaks and turquoise alpine lake in Banff">
+            </div>
+            <div class="card-content">
+              <span class="destination-tag">Canada</span>
+              <h3>Banff Alpine Escape</h3>
+              <p>Immerse yourself in glacial turquoise lakes, dramatic Rocky Mountain peaks, and pristine wilderness trails.</p>
+              <a href="#contact" class="card-link">Plan This Trip →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container contact-wrapper">
+        <div class="contact-info">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Start Your Journey With Us</h2>
+          <p>
+            Have questions about custom itineraries or want early access to new destination guides? Drop us a message and our travel specialists will respond within 24 hours.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Email:</strong> hello@wanderlustapp.example.com</li>
+            <li><strong>Support:</strong> 24/7 Global Traveler Assistance</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Full Name <span aria-hidden="true">*</span></label>
+            <input 
+              type="text" 
+              id="name" 
+              name="name" 
+              placeholder="e.g., Aarav Sharma" 
+              minlength="2" 
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="e.g., aarav@example.com" 
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span aria-hidden="true">*</span></label>
+            <textarea 
+              id="message" 
+              name="message" 
+              rows="5" 
+              placeholder="Tell us about your dream destination or travel questions..." 
+              minlength="10" 
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Wanderlust Travel App. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Script for Mobile Menu & Form Submission Feedback -->
+  <script>
+    const hamburgerBtn = document.getElementById('hamburger-btn');
+    const mainNav = document.getElementById('main-nav');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    // Toggle mobile menu
+    hamburgerBtn.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('active');
+      hamburgerBtn.classList.toggle('open');
+      hamburgerBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close mobile menu when a link is clicked
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('active');
+        hamburgerBtn.classList.remove('open');
+        hamburgerBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Simple submission confirmation while preserving HTML5 validation
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const userName = document.getElementById('name').value.trim();
+      formFeedback.textContent = `Thank you, ${userName}! Your message has been received. We will get back to you shortly.`;
+      formFeedback.style.color = '#0f766e';
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
